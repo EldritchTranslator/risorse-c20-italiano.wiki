@@ -42,8 +42,17 @@ Ci sono tre edizioni di Changeling: the Dreaming: la prima, la seconda, e l'ediz
 
 |Gallain| Phyla|
 |:---------:|:-----:|
-|Inanimae| Glomes · Kubera · Ondinae · Parosemes · Solimonds · Mannikins
+|Inanimae| Glomes · Kubera · Ondinae · Parosemes · Solimonds · Mannikins|
 
 # Corti e Casati
+
+Corte|Casato
+|:---------:|:-----:|
+|Casati Seelie| Beaumayn · Dougal · Eiluned · Fiona · Gwydion · Skathach|
+|Casati Unseelie| Aesin · Ailil · Balor · Danaan · Daireann · Leanhaun · Varich|
+
 # Arti e Cantrip
+
+
+
 # Cultura e storia
