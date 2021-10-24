@@ -2,7 +2,7 @@
 
 **Changeling: il Sogno**  
 
-* Home
+* [Home](https://github.com/EldritchTranslator/risorse-c20-italiano/wiki)
 * Creare un personaggio
 * Kith
 * Corti
