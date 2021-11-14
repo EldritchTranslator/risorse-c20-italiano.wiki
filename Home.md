@@ -7,16 +7,16 @@ _Wiki Changeling ita v0.0000001_
 Ci sono tre edizioni di Changeling: the Dreaming: la prima, la seconda, e l'edizione per il ventennale. Questa wiki si basa principalmente sull'edizione del ventennale, ma se ci saranno informazioni provenienti da altre edizioni verrà segnato.  
 
 ***
-# Fatati  
+# Fatati
 
 ## Fatati europei e comuni
 
 |          | Kith |
 |:---------:|:-----:|
 | [**Kithain**]() | [Boggan]() · [Cluricauno]() · [Eshu]() · [Nocker]() · [Piskie]() · [Pooka]() · [Redcap]() · [Satiro]() · [Sidhe Arcadiano]() · [Sidhe d'Autunno]() · [Sluagh]() · [Troll]() |
-| [**Gallain**]()  | [Ghille Dhu]() · [Korred]() · [Merfolk]() · [Morganed]() · [Oba]() · [Strega di Fiume]() · [Selkie]() · [Wichtel]() · [Wolpertiger]() |  
+| [**Gallain**]()  | [Amante cigno]() · [Ghille Dhu]() · [Korred]() · [Merfolk]() · [Morganed]() · [Oba]() · [Strega di Fiume]() · [Selkie]() · [Wichtel]() · [Wolpertiger]() |  
 
-## Fatati Gallain 
+## Fatati Gallain
 
 |Gallain| Kith |
 |:---------:|:-----:|
@@ -26,7 +26,7 @@ Ci sono tre edizioni di Changeling: the Dreaming: la prima, la seconda, e l'ediz
 |:---------:|:-----:|
 |Menehune| Ali'i · Kahuna · Hana · Kokua · Aumakua |
 
-## Fatati non-Kithain  
+## Fatati non-Kithain
 
 |Gallain| Kwannon-jin |
 |:---------:|:-----:|
@@ -53,6 +53,12 @@ Corte|Casato
 
 # Arti e Cantrip
 
-
+||Arti
+|:---------:|:-----:|
+Arti Changeling | Autunno · Contratto · Cronos · Divinazione · Estate · Imbroglio · Intrecciacieli · Inverno · Ira di drago · Metamorfosi · Nominare · Oniromanzia · Pellegrinaggio · Piretica · Prestidigitazione · Primavera · Primevo · Sovranità|
+|Reami | Attore · Fae · Materiale · Natura · Scena · Tempo |
+Arti rare o proibite | Rovina · Infusione · Cantastorie|
+|Wu Tan| Di Tan · Hou Tan · Tieh Tan · Shui Tan · Lin Tan · Nei Tan|
+Scaglie | Aquis · Petros · Pyros · Stratus · Verdage
 
 # Cultura e storia
